@@ -17,5 +17,6 @@ upload_counts.json
 Thumbs.db
 desktop.ini
 .DS_Store
-.vscode/
 .idea/
+config.bat
+node_modules

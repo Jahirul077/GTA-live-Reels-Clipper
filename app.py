@@ -25,6 +25,8 @@ def find_ffmpeg():
     if system:
         return system
     import imageio_ffmpeg
+import utils.transport
+import utils.session
     return imageio_ffmpeg.get_ffmpeg_exe()
 
 
